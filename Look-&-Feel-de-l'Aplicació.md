@@ -1,6 +1,6 @@
 <p>Aquesta pàgina defineix els aspectes visuals de l'aplicació per garantir una experiència consistent i alineada amb l'estètica desitjada. La paleta de colors i les tipografies s'han seleccionat en funció de l'imatge de referència proporcionada (un cambrer amb tons de vermell, blanc i negre), i els estils de mida per a diferents dispositius estan definits per optimitzar la llegibilitat i l'ús.</p><h2>Paleta de Colors</h2><p>L'aplicació utilitza una combinació de colors clars i foscos amb el vermell com a color principal per destacar els elements d'interacció. Aquí teniu els valors de color utilitzats:</p>
 
-Fons, Negre Claret: #EAEDF2
+Fons, Negre Claret: #424242
 
 Text Principal, Blanc: #FFFFFF
 
