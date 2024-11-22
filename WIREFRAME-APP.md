@@ -1,0 +1,1 @@
+![diagramaAppBar](https://github.com/user-attachments/assets/2da72e01-e5b6-4166-af73-0622b47c75c2)
